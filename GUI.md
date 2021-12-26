@@ -15,7 +15,7 @@ Graph A1- with tsp between 0,3,7
 Graph A3- 
 ![](https://github.com/LiorBreitman8234/Ex2_oop/blob/master/data/A3.jpeg)
 
-Graph A3- with sohrtest path between 5 and 13 
+Graph A3- with shortest path between 5 and 13 
 ![](https://github.com/LiorBreitman8234/Ex2_oop/blob/master/data/A3-shortest-5,13.jpeg)
 
 Graph T0- random positions:
