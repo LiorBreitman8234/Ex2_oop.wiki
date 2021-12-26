@@ -1,1 +1,0 @@
-![](https://github.com/TaliaSeada/Ex3_OOP/blob/master/src/diagram.png)
