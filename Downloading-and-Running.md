@@ -1,6 +1,7 @@
 To get this project you need to clone it into a Pycharm project.
 
 Next, to run it, you need to go to main.py file where you will see this:
+
 ![](https://github.com/LiorBreitman8234/Ex2_oop/blob/master/data/main.jpeg)
 
 if you want to run check and check3, you will need to uncomment it and comment the lines from: ga = GraphAlgo() to ga.plotGraph()
