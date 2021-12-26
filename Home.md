@@ -1,29 +1,10 @@
-Test wiki page
-Java results for algorithms
+This is the 4th assignment on our OOP course as part of our B.sc in computer science
 
-![](https://github.com/LiorBreitman8234/Ex2_oop/blob/master/data/java_results.png)
+In this assignment, we were asked to implement 3 graph theory algorithms: TSP, shortest path, and Center Point
 
-Python run time for algorithms(in nanoseconds)
+We implemented a DiGraph class where the directed graph is represented using a dictionary of nodes and a list of edges
 
-![](https://github.com/LiorBreitman8234/Ex2_oop/blob/master/data/python_results.png)
+To implement all the algorithms we added 2 more algorithms, Dijkstra and BFS: Dijkstra for the shortest path between nodes, and BFS to check if the graph is strongly connected so we can search for a center.
 
-next, we will show plots to compare running time between java and python (in MS)
-comparison for G1 
+The last part was the GUI which we implemented using PyGame. In the Gui, you can see the graph as well as run algorithms on It to see the results
 
-![](https://github.com/LiorBreitman8234/Ex2_oop/blob/master/data/G1.png)
-
-comparison for G2
-
-![](https://github.com/LiorBreitman8234/Ex2_oop/blob/master/data/G2.png)
-
-comparison for G3 
-
-![](https://github.com/LiorBreitman8234/Ex2_oop/blob/master/data/G3.png)
-
-comparison for 1000 nodes
-
-![](https://github.com/LiorBreitman8234/Ex2_oop/blob/master/data/1000.png)
-
-comparison for 10000 nodes
-
-![](https://github.com/LiorBreitman8234/Ex2_oop/blob/master/data/10000.png)
