@@ -89,13 +89,13 @@ Implements the functions of the GraphAlgoInterface.
 4. __isConnected()__ - Returns true if and only if (iff) there is a valid path from each node to each other node.  
    In this method we used bfs algorithm:
 bfs from a node, reverse edges, again bfs from the same node. If we got an integer that is smaller than infinity in both, it means the graph is strongly connected.
-5. __bfs(nodeKey,graph)__ - This method runs over all the nodes in the graph using the BFS algorithm, and checks if these nodes have edges connected to them.
+5. __bfs(nodeKey,graph)__ - This method runs over all the nodes in the graph using the BFS algorithm, and checks if these nodes have edges connected to them. We used a list and acted like it is a queue to insert and pop nodes.
    for bfs algorithm, we will change the tags of the graphs:
    - 0 for undiscovered nodes "white".
    - 1 for discovered but not finished "grey".
    - 2 for finished nodes "black".
 6. __min_index(srcNode, dist_v, node_lst, passed)__ - This function returns the index of the minimum node
-7. __dijkstra(src)__ - This method finds the shortest path between a given node to the rest of the graph's nodes using Dijkstra Algorithm.
+7. __dijkstra(src)__ - This method finds the shortest path between a given node to the rest of the graph's nodes using Dijkstra Algorithm, in this algorithm we use python's heapq for the nodes with their distances from the src node.
 8. __shortest_path(id1, id2)__ - Computes the shortest path between id1 to id2 - as an ordered List of nodes.
    In this method we used Dijkstra algorithm to find the shortest path.
 9. __centerPoint()__ - Finds the node which minimizes the max distance to all the other nodes.
